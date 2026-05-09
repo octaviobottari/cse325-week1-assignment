@@ -1,0 +1,8 @@
+Sales Summary
+----------------------------
+ Total Sales: $ 7.287,49
+
+ Details:
+  store1.json: $ 2.496,25
+  store2.json: $ 3.240,99
+  store3.json: $ 1.550,25
